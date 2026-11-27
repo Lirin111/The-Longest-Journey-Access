@@ -17,7 +17,7 @@ It is a modified version of ScummVM 2026.4.0 with an accessibility layer added t
 
 The accessibility texts and all descriptions are available in every language the game was released in: English, German, French, Spanish, Italian, Polish, Russian, Czech, Hungarian, Norwegian, Dutch, Swedish and Hebrew. The language of your copy of the game is detected automatically. The installer itself is also available in all 13 languages.
 
-The Steam and GOG editions are mainly in English. The included README explains how to play with text and voices in your own language, using an original boxed version or a community language patch.
+The Steam edition is in English only. The GOG edition contains English and Polish, both with full text and voices. For other languages, the included README explains how to play with text and voices in your own language, using an original boxed version or a community language patch.
 
 ## Requirements
 
