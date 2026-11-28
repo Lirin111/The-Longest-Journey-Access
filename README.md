@@ -27,9 +27,9 @@ The Steam edition is in English only. The GOG edition contains English and Polis
 
 ## Download and installation
 
-1. Open the Releases page of this repository and download TLJAccess-v1.0.zip.
+1. Open the Releases page of this repository and download the zip of the latest release, for example TLJAccess-v1.1.zip.
 2. Unpack the zip. It contains TLJAccess-Setup.exe and README.html.
-3. Run TLJAccess-Setup.exe. Choose the language of the installer, then the folder of your game (the folder that contains the file x.xarc), then the folder where the accessible game should be installed.
+3. Run TLJAccess-Setup.exe. Choose the language of the installer, then the folder of your game (the folder that contains the file x.xarc), then the folder where the accessible game should be installed. To update, run the newer setup and choose the same folders: your settings and saved games are kept.
 4. Start the game with the shortcut the installer creates on the desktop and in the Start menu.
 
 Read README.html for the full list of keys, settings and tips. In the game, Shift+F1 speaks the keys you can use on the current screen.
